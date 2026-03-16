@@ -1,0 +1,10 @@
+name: RunPlayer
+version: v1
+description: A plugin made to run commands as a player
+author: creeper_diamonds
+main: net.callicamc.runfor.RunFor
+api-version: 1.21
+commands:
+  runfor:
+    description: Force a player to run a command without real perms.
+    permission: op

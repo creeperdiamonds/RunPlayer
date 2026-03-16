@@ -1,0 +1,16 @@
+# Commands that can NEVER be executed via /runfor
+# Even if the admin is OP, these are blocked for safety.
+blacklisted-commands:
+  - "op"
+  - "deop"
+  - "stop"
+  - "reload"
+  - "rl"
+  - "luckperms"
+  - "lp"
+  - "permissions"
+  - "sudo"
+
+# Should we notify the admin when a command is blocked?
+notify-on-block: true
+block-message: "&c[Security] The command /%cmd% is blacklisted for your safety."
