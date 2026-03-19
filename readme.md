@@ -18,3 +18,6 @@ blacklisted-commands:
   - "deop"
   - "stop"
   - "luckperms"
+```
+\---
+*[folia version is here](https://github.com/creeperdiamonds/RunPlayer-folia)*
